@@ -45,24 +45,52 @@ We follow the same steps for aligning the components onto their respective      
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
-## INPUT: 
+Open the Browser panel and identify the individual components
+Convert the required bodies into separate components using Create Components
+from Bodies.
+Place the main gripper plate as the base component.
+Position the gear mechanism over the corresponding circular opening
+Align the gear centre hole with the required mounting hole.
+Position the connecting link according to the 31 mm centre distance.
+Attach the clamp to the connecting link using the corresponding circular h
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+<img width="412" height="510" alt="image" src="https://github.com/user-attachments/assets/23dd8cd8-ec1f-4144-be5d-111e8588e8c4" />
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+9. Select Revolute Joint for rotating connections and Rigid Joint for fixed connections.
+10. Check that the gear and connecting links are correctly aligned
+11. Verify that the clamps are positioned properly for gripping operations
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+12. Step 9: Check the movement of the gripper
+1. Select the Revolute Joint connecting the gear mechanism
+2. use the Drive Joint option to rotate the gear.
+3. Observe the movement of the connecting link.
+4. Check the corresponding movement of the clamp.
+5. Verify that the mechanism opens and closes without interference
+6. Make the necessary adjustments to the joint positions if required
+Step IO: Apply material and appearance
+1. Select the individual components of the robotic grippe
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+2. <img width="647" height="796" alt="image" src="https://github.com/user-attachments/assets/9009e0b5-e854-4127-9dde-61eb162e601e" />
+
+.
+4.
+5.
+6.
+Select suitable materials such as aluminium or steel.
+Apply different colours to the base plate, gear, connecting links and clamps.
+Adjust the appearance to make the model visually clear
+Inspect the completed assembly.
+Step 11 : Generate the final isometric view (Drawing file)
+2.
+3.
+Select the Drawing the upper-right corner.
+Choose the Isometric view.
+Adjust the zoom to display the complete robotic gripper
+
 
 ## OUTPUT:
+<img width="1025" height="541" alt="image" src="https://github.com/user-attachments/assets/8e5d7004-c932-4ae6-993a-571b81219e70" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
